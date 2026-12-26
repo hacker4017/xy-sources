@@ -76,8 +76,17 @@
     "主题标签",
     "可信度",
     "关联结论页",
-    "更新日期"
+    "更新日期",
+    "状态",
+    "复核日期"
   ],
+  "index_statuses": [
+    "现行",
+    "作废",
+    "待确认"
+  ],
+  "alias_file": "检索关键词别名.xlsx",
+  "homepage_prefix": "首页-知识库导航-",
   "index_file": "资料总索引.xlsx",
   "fixed_name_files": [
     "规则-资料管理员.md",
