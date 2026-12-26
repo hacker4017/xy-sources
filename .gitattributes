@@ -1,0 +1,5 @@
+# 固定行尾，避免 Windows 自动转换破坏中文批处理
+*.bat text eol=crlf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
