@@ -41,7 +41,7 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 from xml.sax.saxutils import escape as _xml_escape
 
-APP_VERSION = "1.3.0"
+APP_VERSION = "1.3.1"
 
 # ---------------------------------------------------------------------------
 # 默认配置（全部可改；写到库根目录 config.json 后，以 config.json 为准）
